@@ -4,12 +4,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>visit-kuratnik</title>
 </head>
 
 <body>
 
-  <a href="https://ibb.co/rfTZQYTh"><img src="https://i.ibb.co/4g9jFz9L/file-0000000085d8821089dea0fe1afebf91.png" alt="file-0000000085d8821089dea0fe1afebf91" border="0"></a><br /><a target='_blank' href='https://bucket.ru/'>s3 клиент на русском</a><br />
+  <a href="https://ibb.co/rfTZQYTh"><img src="https://i.ibb.co/4g9jFz9L/file-0000000085d8821089dea0fe1afebf91.png" alt="file-0000000085d8821089dea0fe1afebf91" border="0"></a><br />
 
   <h1>kyratnik-join</h1>
 
