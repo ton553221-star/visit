@@ -21,8 +21,7 @@
 
   <h3>что же тут такого?</h3>
 
-  <a href="https://ibb.co/MK0VkV1"><img src="https://i.ibb.co/fZwpdpN/file-00000000d98082108a78986994a21145.png" alt="file-00000000d98082108a78986994a21145" border="0"></a><br /><a target='_blank' href='https://bucket.ru/'>s3 клиент на русском</a><br />
-
+  <a href="https://ibb.co/MK0VkV1"><img src="https://i.ibb.co/fZwpdpN/file-00000000d98082108a78986994a21145.png" alt="file-00000000d98082108a78986994a21145" border="0"></a><br />
   <p>
     🐔 Курятник — это не просто группа,<br>
     а уютное место для общения, знакомств<br>
@@ -37,7 +36,7 @@
 
   <h1>что тут говорят?</h1>
 
-  <a href="https://ibb.co/6Rhr4mxq"><img src="https://i.ibb.co/LzwYC8Ws/file-00000000149c82109e6d7eb78285083a.png" alt="file-00000000149c82109e6d7eb78285083a" border="0"></a><br /><a target='_blank' href='https://bucket.ru/'>s3 клиент на русском</a><br />
+  <a href="https://ibb.co/6Rhr4mxq"><img src="https://i.ibb.co/LzwYC8Ws/file-00000000149c82109e6d7eb78285083a.png" alt="file-00000000149c82109e6d7eb78285083a" border="0"></a><br />
 
   <h3>
     если захотелось к нам<br>
